@@ -1,1 +1,1 @@
-Welcome to the Home-bank wiki!
+Is this bank FDIC insured?
